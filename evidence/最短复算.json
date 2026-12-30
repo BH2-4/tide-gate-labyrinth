@@ -1,0 +1,225 @@
+{
+  "input": {
+    "id": "twin",
+    "navTitle": "双潮航线",
+    "title": "两张船票，同一刻靠岸",
+    "place": "回澜湾 · 双潮航线",
+    "grid": [
+      "############",
+      "#.1.1#22...#",
+      "#.##...###E#",
+      "#S11.#1.1..#",
+      "############"
+    ],
+    "challenge": "twin"
+  },
+  "initialBeat": 0,
+  "rule": "独立按每一拍展开全部合法动作，以本拍终点格合并，并将所有前驱的动作序列数相加。遇闭闸和岸石的无效按键不计步，不列入动作。等只在允许时保留原格、不重新验门。第一次到达 E 时回溯保存全部同长动作序列。",
+  "columns": "beat 抵达拍，cells 当前拍可达格数，paths 到全部格子的有效动作序列数，arrivals 到终点的有效动作序列数。",
+  "modes": [
+    {
+      "canWait": true,
+      "firstArrival": 14,
+      "layers": [
+        {
+          "beat": 0,
+          "cells": 1,
+          "paths": 1,
+          "arrivals": 0
+        },
+        {
+          "beat": 1,
+          "cells": 3,
+          "paths": 3,
+          "arrivals": 0
+        },
+        {
+          "beat": 2,
+          "cells": 4,
+          "paths": 7,
+          "arrivals": 0
+        },
+        {
+          "beat": 3,
+          "cells": 6,
+          "paths": 21,
+          "arrivals": 0
+        },
+        {
+          "beat": 4,
+          "cells": 8,
+          "paths": 49,
+          "arrivals": 0
+        },
+        {
+          "beat": 5,
+          "cells": 10,
+          "paths": 147,
+          "arrivals": 0
+        },
+        {
+          "beat": 6,
+          "cells": 11,
+          "paths": 347,
+          "arrivals": 0
+        },
+        {
+          "beat": 7,
+          "cells": 12,
+          "paths": 1045,
+          "arrivals": 0
+        },
+        {
+          "beat": 8,
+          "cells": 13,
+          "paths": 2487,
+          "arrivals": 0
+        },
+        {
+          "beat": 9,
+          "cells": 14,
+          "paths": 7519,
+          "arrivals": 0
+        },
+        {
+          "beat": 10,
+          "cells": 16,
+          "paths": 18009,
+          "arrivals": 0
+        },
+        {
+          "beat": 11,
+          "cells": 18,
+          "paths": 54651,
+          "arrivals": 0
+        },
+        {
+          "beat": 12,
+          "cells": 20,
+          "paths": 131711,
+          "arrivals": 0
+        },
+        {
+          "beat": 13,
+          "cells": 22,
+          "paths": 401111,
+          "arrivals": 0
+        },
+        {
+          "beat": 14,
+          "cells": 23,
+          "paths": 973044,
+          "arrivals": 7
+        }
+      ],
+      "paths": [
+        "↑↑→→→↓→→↓→→→→↑",
+        "→等→→↑等→→↓→→→→↑",
+        "→等→→等↑→→↓→→→→↑",
+        "→等→等→↑→→↓→→→→↑",
+        "→等→→↑→等→↓→→→→↑",
+        "→等→→↑→→等↓→→→→↑",
+        "→等→→↑→→↑等→→→→↓"
+      ]
+    },
+    {
+      "canWait": false,
+      "firstArrival": 14,
+      "layers": [
+        {
+          "beat": 0,
+          "cells": 1,
+          "paths": 1,
+          "arrivals": 0
+        },
+        {
+          "beat": 1,
+          "cells": 2,
+          "paths": 2,
+          "arrivals": 0
+        },
+        {
+          "beat": 2,
+          "cells": 2,
+          "paths": 3,
+          "arrivals": 0
+        },
+        {
+          "beat": 3,
+          "cells": 3,
+          "paths": 6,
+          "arrivals": 0
+        },
+        {
+          "beat": 4,
+          "cells": 3,
+          "paths": 10,
+          "arrivals": 0
+        },
+        {
+          "beat": 5,
+          "cells": 4,
+          "paths": 20,
+          "arrivals": 0
+        },
+        {
+          "beat": 6,
+          "cells": 4,
+          "paths": 35,
+          "arrivals": 0
+        },
+        {
+          "beat": 7,
+          "cells": 6,
+          "paths": 71,
+          "arrivals": 0
+        },
+        {
+          "beat": 8,
+          "cells": 5,
+          "paths": 127,
+          "arrivals": 0
+        },
+        {
+          "beat": 9,
+          "cells": 7,
+          "paths": 263,
+          "arrivals": 0
+        },
+        {
+          "beat": 10,
+          "cells": 6,
+          "paths": 475,
+          "arrivals": 0
+        },
+        {
+          "beat": 11,
+          "cells": 8,
+          "paths": 1005,
+          "arrivals": 0
+        },
+        {
+          "beat": 12,
+          "cells": 7,
+          "paths": 1823,
+          "arrivals": 0
+        },
+        {
+          "beat": 13,
+          "cells": 9,
+          "paths": 3933,
+          "arrivals": 0
+        },
+        {
+          "beat": 14,
+          "cells": 8,
+          "paths": 7150,
+          "arrivals": 1
+        }
+      ],
+      "paths": [
+        "↑↑→→→↓→→↓→→→→↑"
+      ]
+    }
+  ]
+}
